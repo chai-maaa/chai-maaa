@@ -1,16 +1,34 @@
-## Hi there 👋
+## Hi, I'm Chaima 👋
 
-<!--
-**chai-maaa/chai-maaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Business Intelligence Student | Data Analytics Enthusiast
 
-Here are some ideas to get you started:
+I'm a third-year Business Intelligence student interested in transforming data into meaningful insights and building useful digital solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎯 Areas of Interest
+
+- Business Intelligence & Data Analytics
+- Data Visualization & Reporting
+- Database Management
+- Web Application Development
+
+🛠️ Technologies & Tools
+
+- BI & Data: Power BI, Excel, SQL
+- Programming: JavaScript
+- Currently Learning: Python for Data Analysis
+
+🚀 Featured Project
+
+"SONEDE Intervention" (https://github.com/chai-maaa/sonede-intervention)
+
+A web application project dedicated to managing water service interventions.
+
+🌱 Currently Learning
+
+- Python for Data Analysis
+- Data Analytics
+- Advanced BI concepts
+
+💡 My Goal
+
+To build practical projects, strengthen my technical skills, and grow into a Business Intelligence & Data Analyst professional.

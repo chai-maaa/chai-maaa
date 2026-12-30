@@ -5,15 +5,12 @@
 I study Business Computing (Informatique de Gestion), with a specialization in Business Intelligence, at FSJEG Jendouba, Tunisia. I enjoy turning raw data into clear, useful insights for decision-making.
 
 ## 🛠️ Skills
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
 
-**Data modeling:** Data Warehousing, Star Schema
+| Area | Tools |
+|---|---|
+| **BI & Visualization** | ![Power BI](https://img.shields.io/badge/Power_BI-B8860B?style=flat-square&labelColor=1F2937) ![Tableau](https://img.shields.io/badge/Tableau-1F6FB2?style=flat-square&labelColor=1F2937) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&labelColor=1F2937) |
+| **Data** | ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&labelColor=1F2937) ![Data Warehouse](https://img.shields.io/badge/Data_Warehouse-475569?style=flat-square&labelColor=1F2937) ![Star Schema](https://img.shields.io/badge/Star_Schema-475569?style=flat-square&labelColor=1F2937) |
+| **Web** | ![JavaScript](https://img.shields.io/badge/JavaScript-A16207?style=flat-square&labelColor=1F2937&logo=javascript&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-C2410C?style=flat-square&labelColor=1F2937&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&labelColor=1F2937&logo=css&logoColor=white) |
 
 ## 🚀 Featured Projects
 **[Sales & Profitability Analysis](https://github.com/chai-maaa/sales-profitability-bi)**: star schema, SQL and DAX on synthetic sales data.

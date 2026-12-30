@@ -15,7 +15,9 @@ I study Business Computing (Informatique de Gestion), with a specialization in B
 
 **Data modeling:** Data Warehousing, Star Schema
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
+**[Sales & Profitability Analysis](https://github.com/chai-maaa/sales-profitability-bi)**: star schema, SQL and DAX on synthetic sales data.
+
 **[SONEDE Intervention](https://github.com/chai-maaa/sonede-intervention)**: a web app to add, track and manage water network interventions (HTML, CSS, JavaScript).
 
 ## 🌱 Currently Learning

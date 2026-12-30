@@ -6,11 +6,10 @@ I study Business Computing (Informatique de Gestion), with a specialization in B
 
 ## 🛠️ Skills
 
-| Area | Tools |
-|---|---|
-| **BI & Visualization** | ![Power BI](https://img.shields.io/badge/Power_BI-B8860B?style=flat-square&labelColor=1F2937) ![Tableau](https://img.shields.io/badge/Tableau-1F6FB2?style=flat-square&labelColor=1F2937) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&labelColor=1F2937) |
-| **Data** | ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&labelColor=1F2937) ![Data Warehouse](https://img.shields.io/badge/Data_Warehouse-475569?style=flat-square&labelColor=1F2937) ![Star Schema](https://img.shields.io/badge/Star_Schema-475569?style=flat-square&labelColor=1F2937) |
-| **Web** | ![JavaScript](https://img.shields.io/badge/JavaScript-A16207?style=flat-square&labelColor=1F2937&logo=javascript&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-C2410C?style=flat-square&labelColor=1F2937&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&labelColor=1F2937&logo=css&logoColor=white) |
+<table><tr><td align="center" width="110"><img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="Power BI" height="48"/><br><b>Power BI</b></td><td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/azuresqldatabase/azuresqldatabase-original.svg" alt="SQL" height="48"/><br><b>SQL</b></td><td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/python/python-original.svg" alt="Python" height="48"/><br><b>Python</b><br><sub>Learning</sub></td><td align="center" width="110"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Microsoft_Office_Excel_%282019%E2%80%932025%29.svg" alt="Excel" height="48"/><br><b>Excel</b></td></tr></table>
+<table><tr><td align="center" width="110"><img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Tableau_Logo.png" alt="Tableau" height="48"/><br><b>Tableau</b></td><td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" height="48"/><br><b>JavaScript</b></td><td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/html5/html5-original.svg" alt="HTML5" height="48"/><br><b>HTML5</b></td><td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/css3/css3-original.svg" alt="CSS3" height="48"/><br><b>CSS3</b></td></tr></table>
+
+**Data modeling:** Data Warehousing, Star Schema
 
 ## 🚀 Featured Projects
 **[Sales & Profitability Analysis](https://github.com/chai-maaa/sales-profitability-bi)**: star schema, SQL and DAX on synthetic sales data.

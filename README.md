@@ -5,12 +5,18 @@
 I study Business Computing (Informatique de Gestion), with a specialization in Business Intelligence, at FSJEG Jendouba, Tunisia. I enjoy turning raw data into clear, useful insights for decision-making.
 
 ## 🛠️ Skills
-- **BI & Visualization:** Power BI, Tableau, Excel
-- **Data:** SQL, Data Warehousing, Star Schema
-- **Web:** JavaScript, HTML, CSS
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
+
+**Data modeling:** Data Warehousing, Star Schema
 
 ## 🚀 Featured Project
-**[SONEDE Intervention](https://github.com/chai-maaa/sonede-intervention)**: a web app for managing water service interventions.
+**[SONEDE Intervention](https://github.com/chai-maaa/sonede-intervention)**: a web app to add, track and manage water network interventions (HTML, CSS, JavaScript).
 
 ## 🌱 Currently Learning
 Python for Data Analysis and advanced BI concepts.

@@ -25,3 +25,6 @@ Python for Data Analysis and advanced BI concepts.
 
 ## 🌍 Languages
 Arabic (native) · French (good) · English (intermediate)
+
+## 📫 Connect with me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/chaima-souilhi-290b44372)
